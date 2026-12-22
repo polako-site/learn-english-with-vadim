@@ -44,9 +44,6 @@ const Credentials = () => {
   }, {
     value: "100%",
     label: "Attendance"
-  }, {
-    value: "17+",
-    label: "Years Teaching"
   }];
   return <section id="credentials" className="py-24 bg-background">
       <div className="container mx-auto px-6">
@@ -110,7 +107,7 @@ const Credentials = () => {
             </div>
 
             {/* Stats Grid */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
               {stats.map(stat => <div key={stat.label} className="text-center p-4 rounded-xl bg-muted/50">
                   <div className="text-2xl md:text-3xl font-serif font-bold text-primary">
                     {stat.value}
