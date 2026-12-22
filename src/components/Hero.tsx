@@ -14,11 +14,6 @@ const Hero = () => {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Content */}
           <div className="text-primary-foreground order-2 lg:order-1">
-            <div className="inline-flex items-center gap-2 bg-secondary/20 text-secondary px-4 py-2 rounded-full mb-6 animate-fade-in">
-              <Star className="w-4 h-4 fill-current" />
-              <span className="text-sm font-medium">17+ Years of Excellence</span>
-            </div>
-
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold leading-tight mb-6 animate-fade-in-up">
               Master English with a{" "}
               <span className="text-gradient">Cambridge-Certified</span>{" "}
