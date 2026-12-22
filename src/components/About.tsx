@@ -35,7 +35,7 @@ const About = () => {
             </h2>
             
             <div className="space-y-4 text-muted-foreground leading-relaxed mb-8">
-              <p>Hi! I'm Vadim, a CELTA-certified English and Russian tutor with over 17 years of teaching experience. My journey includes a Master's degree with distinction from the prestigious University of Bath, UK, and a placement at the United Nations as a practising translator.</p>
+              <p>Hi! I'm Vadim, a CELTA-certified English and Russian tutor with years of teaching experience. My journey includes a Master's degree with distinction from the prestigious University of Bath, UK, and a placement at the United Nations as a practising translator.</p>
               <p>Whether you're preparing for Cambridge Exams (FCE, CAE, CPE), IELTS (I scored 8.5 with 9.0 in Speaking and Listening), mastering Business English, or simply wanting to speak more confidently, I tailor every lesson to your unique goals.</p>
               <p>
                 My teaching philosophy combines academic rigor with a relaxed, communicative approach. 
