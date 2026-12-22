@@ -162,11 +162,11 @@ const Testimonials = () => {
         <p className="text-center text-muted-foreground/70 text-xs mt-12 max-w-3xl mx-auto leading-relaxed">
           Shortened and anonymised testimonials are published on the basis of Polako Inc's legitimate interest in demonstrating service quality, for informational purposes only. If you would like your testimonial removed, please contact:{" "}
           <a 
-            href="mailto:vadim.panas@bath.edu" 
+            href="mailto:polako.english@proton.me" 
             className="text-secondary hover:underline"
           >
-            vadim.panas@bath.edu
-          </a>
+            polako.english@proton.me
+          </a>.
         </p>
       </div>
     </section>
