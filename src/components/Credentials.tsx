@@ -41,13 +41,13 @@ const Credentials = () => {
   }];
   const stats = [{
     value: "5.0",
-    label: "Student Rating"
+    label: "Student Rating on italki"
   }, {
     value: "100%",
-    label: "Response Rate"
+    label: "Response Rate on italki"
   }, {
     value: "100%",
-    label: "Attendance"
+    label: "Attendance on italki"
   }];
   return <section id="credentials" className="py-24 bg-background">
       <div className="container mx-auto px-6">
