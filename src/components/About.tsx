@@ -38,7 +38,7 @@ const About = () => {
               <p>Hi! I'm Vadim, a CELTA-certified English and Russian tutor with years of teaching experience. My journey includes a Master's degree with distinction from the prestigious University of Bath, UK, and a placement at the United Nations as a practising translator.</p>
               <p>Whether you're preparing for Cambridge Exams (FCE, CAE, CPE), IELTS (I scored 8.5 with 9.0 in Speaking and Listening), mastering Business English, or simply wanting to speak more confidently, I tailor every lesson to your unique goals.</p>
               <p>
-                My teaching philosophy combines academic rigor with a relaxed, communicative approach. 
+                My teaching philosophy combines academic rigour with a relaxed, communicative approach. 
                 I believe that learning should be engaging—so let's use your interests, whether it's 
                 gaming, TV shows, or travel, to make your English journey memorable!
               </p>
