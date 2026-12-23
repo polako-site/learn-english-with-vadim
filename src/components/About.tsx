@@ -16,7 +16,7 @@ const About = () => {
   }, {
     icon: Heart,
     title: "Passionate Educator",
-    description: "17+ years dedicated to helping students achieve their language goals"
+    description: "Dedicated to helping students build confidence and achieve their language goals."
   }];
   return <section id="about" className="py-24 bg-gradient-to-b from-background to-muted/30">
       <div className="container mx-auto px-6">
@@ -31,7 +31,7 @@ const About = () => {
           <div>
             <span className="text-secondary font-medium uppercase tracking-wider text-sm">About Me</span>
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mt-2 mb-6">
-              Your Partner in Language Mastery
+              Personalised Language Learning
             </h2>
             
             <div className="space-y-4 text-muted-foreground leading-relaxed mb-8">

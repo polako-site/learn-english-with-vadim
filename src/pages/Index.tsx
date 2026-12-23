@@ -15,7 +15,7 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Expert English & Russian Tuition | CELTA Certified | 17+ Years Experience</title>
+        <title>Expert English & Russian Tuition | CELTA Certified | Years of experience</title>
         <meta
           name="description"
           content="Professional English and Russian lessons with a CELTA-certified teacher. IELTS, Cambridge exams, business English, and conversation classes. MA from University of Bath. Book your trial lesson today."
@@ -30,7 +30,7 @@ const Index = () => {
         <meta property="og:title" content="Expert English & Russian Tuition | Vadim Panas" />
         <meta
           property="og:description"
-          content="Master English with a Cambridge-certified professional. 17+ years of experience, IELTS 8.5, MA from University of Bath."
+          content="Master English with a Cambridge-certified professional. 10+ years of teaching online, IELTS 8.5, MA from University of Bath."
         />
         <meta property="og:type" content="website" />
         
@@ -41,7 +41,7 @@ const Index = () => {
             "@type": "Person",
             name: "Vadim",
             jobTitle: "English & Russian Teacher",
-            description: "CELTA-certified language teacher with 17+ years of experience",
+            description: "CELTA-certified language teacher with 10+ years of teaching online.",
             knowsLanguage: ["English", "Russian", "French", "Serbian"],
             hasCredential: [
               {

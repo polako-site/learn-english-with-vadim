@@ -21,7 +21,7 @@ const faqItems = [
   },
   {
     question: "What payment methods do you accept?",
-    answer: "I accept credit/debit cards, SEPA, other bank transfers (in EUR or your currency as agreed), and USDT. Payment is taken at or right after booking according to the selected lesson category."
+    answer: "I accept SEPA transfers and bank transfers. Other payment options are available upon request. Payment is taken at or right after booking according to the selected lesson category."
   },
   {
     question: "What is your cancellation and rescheduling policy?",

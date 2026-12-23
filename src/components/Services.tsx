@@ -6,9 +6,11 @@ const Services = () => {
     {
       icon: Target,
       title: "Exam Preparation",
-      description: "IELTS, Cambridge FCE/CAE/CPE, and other international exams",
+      description: "IELTS, Cambridge FCE/CAE/CPE, and other English tests",
       price: "€25.00",
-      priceNote: "/ 60 min",
+      priceNote: "/ 60 min for one",
+      pairedPrice: "€35.00",
+      pairedPriceNote: "/ 60 min for two people",
       features: ["Personalised study plans", "Practice tests & feedback", "Speaking & writing focus", "Score improvement strategies"],
       featured: true,
       badge: null,
@@ -81,7 +83,7 @@ const Services = () => {
       priceNote: "/ 60 min",
       features: ["Groups of 4–6 students", "Friendly atmosphere", "Convenient scheduling", "Homework included"],
       featured: false,
-      badge: "Coming soon",
+      badge: null,
     },
   ];
 
@@ -149,6 +151,13 @@ const Services = () => {
                 >
                   {service.priceNote}
                 </span>
+                {service.pairedPrice && (
+                  <div className="mt-2">
+                    <span className="text-sm text-primary-foreground/70">or </span>
+                    <span className="text-3xl font-serif font-bold">{service.pairedPrice}</span>
+                    <span className="text-sm ml-1 text-primary-foreground/70">{service.pairedPriceNote}</span>
+                  </div>
+                )}
               </div>
 
               <ul className="space-y-2 mb-6">

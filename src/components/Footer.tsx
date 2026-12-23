@@ -1,7 +1,6 @@
 
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear();
   
   return (
     <footer className="py-8 bg-muted/50 border-t border-border">
@@ -35,7 +34,7 @@ const Footer = () => {
 
           <div className="text-sm text-muted-foreground text-center md:text-right">
             <div className="mb-1">
-              © {currentYear} Polako Inc.
+              © 2026-2027 Polako Inc
             </div>
             <div className="text-xs">
               <a href="mailto:polako.english@proton.me" className="hover:text-foreground transition-colors">
