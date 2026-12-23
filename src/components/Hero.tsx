@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Award, BookOpen, Globe, Star } from "lucide-react";
+import { Award, BookOpen, Globe, GraduationCap, Star } from "lucide-react";
 import heroPhoto from "@/assets/hero-photo.jpg";
 const Hero = () => {
   return <section className="relative min-h-screen flex items-center overflow-hidden">
@@ -67,6 +67,10 @@ const Hero = () => {
               <img src={heroPhoto} alt="Vadim - English Teacher" className="relative w-72 md:w-80 lg:w-96 h-auto rounded-2xl shadow-elevated object-cover" />
               
               {/* Floating badges */}
+              <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-background text-foreground px-4 py-3 rounded-xl shadow-card flex items-center gap-2 whitespace-nowrap">
+                <GraduationCap className="w-5 h-5 text-secondary shrink-0" aria-hidden="true" />
+                <span className="text-sm font-medium">Extensive teaching experience</span>
+              </div>
               <div className="absolute -left-4 top-8 bg-background text-foreground px-4 py-3 rounded-xl shadow-card flex items-center gap-2 animate-float">
                 <Award className="w-5 h-5 text-secondary" />
                 <span className="text-sm font-medium">CELTA Certified</span>
