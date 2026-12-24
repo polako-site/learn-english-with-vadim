@@ -1,23 +1,19 @@
 import { Award, Star, Building, BookOpen, ExternalLink } from "lucide-react";
 import CertificateDialog from "./CertificateDialog";
-import celtaCertificate from "@/assets/certificates/CELTA.png.asset.json";
-import maCertificate from "@/assets/certificates/MA_Bath.png.asset.json";
-import ieltsCertificate from "@/assets/certificates/IELTS_result.jpg.asset.json";
-import unCertificate from "@/assets/certificates/UN_Placement.jpg.asset.json";
 const Credentials = () => {
   const credentials = [{
     icon: Award,
     title: "CELTA Certificate",
     institution: "Cambridge Assessment",
     description: "Internationally recognized teaching qualification",
-    certificateImage: celtaCertificate.url,
+    certificateImage: "/certificates/CELTA.png?v=569c5c9b1779",
     certificateAlt: "CELTA Certificate from University of Cambridge"
   }, {
     icon: BookOpen,
     title: "MA in Translation & Interpreting",
     institution: "University of Bath (with Distinction)",
     description: "One of the UK's top programs for linguistics",
-    certificateImage: maCertificate.url,
+    certificateImage: "/certificates/MA_Bath.png?v=eeebebdf7df8",
     certificateAlt: "Master of Arts degree from University of Bath"
   }, {
     icon: Award,
@@ -29,14 +25,14 @@ const Credentials = () => {
     title: "IELTS Academic 8.5",
     institution: "9.0 in Speaking & Listening",
     description: "Expert-level English proficiency",
-    certificateImage: ieltsCertificate.url,
+    certificateImage: "/certificates/IELTS_result.jpg?v=580734e3b675",
     certificateAlt: "IELTS Academic test result showing band score 8.5"
   }, {
     icon: Building,
     title: "UN Placement",
     institution: "United Nations",
     description: "Translation placement at the United Nations",
-    certificateImage: unCertificate.url,
+    certificateImage: "/certificates/UN_Placement.jpg?v=daa5944ef3a1",
     certificateAlt: "United Nations placement certificate"
   }];
   const stats = [{
