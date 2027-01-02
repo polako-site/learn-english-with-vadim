@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { BookOpen, Briefcase, MessageCircle, Target, GraduationCap, Globe, Check, Users, BookMarked, Sparkles, Clock } from "lucide-react";
+import { BookOpen, Briefcase, MessageCircle, Target, GraduationCap, Globe, Check, Users, BookMarked, Sparkles, Clock, TrendingUp } from "lucide-react";
 
 const Services = () => {
   const services = [
@@ -91,7 +91,7 @@ const Services = () => {
     <section id="services" className="py-24 bg-muted/30">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-8">
           <span className="text-secondary font-medium uppercase tracking-wider text-sm">Class Options</span>
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground mt-2 mb-4">
             Tailored Lessons for Your Goals
@@ -100,6 +100,17 @@ const Services = () => {
             From exam preparation to casual conversation, find the perfect program
             to achieve your language learning objectives.
           </p>
+        </div>
+
+        {/* Temporary pricing note */}
+        <div className="max-w-3xl mx-auto mb-12">
+          <div className="flex items-start gap-3 rounded-xl border border-secondary/40 bg-secondary/10 px-5 py-4 shadow-soft">
+            <TrendingUp className="w-5 h-5 text-secondary shrink-0 mt-0.5" aria-hidden="true" />
+            <p className="text-sm text-foreground/90 text-left">
+              <span className="font-semibold">Heads up:</span> rates go up in January.
+              Book a package of lessons now to lock in today's prices.
+            </p>
+          </div>
         </div>
 
         {/* Services Grid */}
